@@ -3,7 +3,7 @@ module github.com/bakito/crd-gen
 go 1.27.5
 
 require (
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	k8s.io/apiextensions-apiserver v0.37.4
