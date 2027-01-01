@@ -14,8 +14,8 @@ import (
 	"strings"
 	"unicode"
 
-	apiv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
-	"k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset"
+	apiv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
+	"k8s.io/apiextensions-api/pkg/client/clientset/clientset"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/util/json"
 	"k8s.io/apimachinery/pkg/util/yaml"
@@ -277,7 +277,7 @@ func (r *CustomResources) generateStructs(schema *apiv1.JSONSchemaProps, cr *Cus
 			cr.Imports[`"k8s.io/apimachinery/pkg/util/intstr"`] = true
 		} else {
 			fieldType = "apiextensionsv1.JSON"
-			cr.Imports[`apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"`] = true
+			cr.Imports[`apiextensionsv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"`] = true
 		}
 
 		if prop.Items != nil && len(prop.Items.Schema.Enum) > 0 {

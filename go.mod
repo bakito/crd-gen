@@ -6,7 +6,7 @@ require (
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
-	k8s.io/apiextensions-apiserver v0.38.0
+	k8s.io/apiextensions-api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
 	sigs.k8s.io/controller-runtime v0.25.3
@@ -64,7 +64,7 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	k8s.io/api v0.38.0 // indirect
-	k8s.io/apiextensions-api v0.38.0 // indirect
+	k8s.io/apiextensions-apiserver v0.38.0 // indirect
 	k8s.io/code-generator v0.38.0 // indirect
 	k8s.io/gengo/v2 v2.0.0-20261201014101-14b0fe469b16 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
